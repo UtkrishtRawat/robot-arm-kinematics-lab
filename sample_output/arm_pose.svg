@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620">
+<rect width="100%" height="100%" fill="#fbfbf8"/>
+<text x="24" y="34" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#222">3-DOF arm pose</text>
+<line x1="95.0" y1="334.0" x2="665.0" y2="334.0" stroke="#cccccc"/>
+<line x1="380.0" y1="49.0" x2="380.0" y2="619.0" stroke="#cccccc"/>
+<circle cx="520.1" cy="346.1" r="21.7" fill="#f2c6c6" stroke="#b44" stroke-width="2"/>
+<text x="546.8" y="346.1" font-family="Arial, sans-serif" font-size="12" fill="#933">fixture</text>
+<polyline points="380.0,334.0 413.1,230.5 497.2,221.6 553.9,242.2" fill="none" stroke="#245a8f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="380.0" cy="334.0" r="8" fill="#fff" stroke="#245a8f" stroke-width="3"/>
+<text x="391.0" y="325.0" font-family="Arial, sans-serif" font-size="12" fill="#333">base</text>
+<circle cx="413.1" cy="230.5" r="8" fill="#fff" stroke="#245a8f" stroke-width="3"/>
+<text x="424.1" y="221.5" font-family="Arial, sans-serif" font-size="12" fill="#333">elbow</text>
+<circle cx="497.2" cy="221.6" r="8" fill="#fff" stroke="#245a8f" stroke-width="3"/>
+<text x="508.2" y="212.6" font-family="Arial, sans-serif" font-size="12" fill="#333">wrist</text>
+<circle cx="553.9" cy="242.2" r="8" fill="#fff" stroke="#245a8f" stroke-width="3"/>
+<text x="564.9" y="233.2" font-family="Arial, sans-serif" font-size="12" fill="#333">tip</text>
+<path d="M 544.9 242.2 L 562.9 242.2 M 553.9 233.2 L 553.9 251.2" stroke="#178a4c" stroke-width="3"/>
+<text x="24" y="596" font-family="Arial, sans-serif" font-size="13" fill="#444">q = (72.3, -66.2, -26.0) deg   tip = (0.720, 0.380) m   phi = -20.0 deg</text>
+</svg>

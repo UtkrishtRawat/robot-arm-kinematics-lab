@@ -1,0 +1,182 @@
+{
+  "arm": {
+    "link_lengths_m": [
+      0.45,
+      0.35,
+      0.25
+    ],
+    "joint_limits_deg": [
+      [
+        -170.0,
+        170.0
+      ],
+      [
+        -150.0,
+        150.0
+      ],
+      [
+        -150.0,
+        150.0
+      ]
+    ],
+    "start_q_deg": [
+      35.0,
+      -40.0,
+      20.0
+    ]
+  },
+  "inverse_kinematics": [
+    {
+      "label": "pick pose",
+      "target": {
+        "x_m": 0.72,
+        "y_m": 0.38,
+        "phi_deg": -20.0
+      },
+      "success": true,
+      "q_deg": [
+        72.274843,
+        -66.231763,
+        -26.042614
+      ],
+      "achieved_pose": {
+        "x_m": 0.719982,
+        "y_m": 0.379981,
+        "phi_deg": -19.999534
+      },
+      "position_error_m": 2.61e-05,
+      "angle_error_deg": 0.000467,
+      "iterations": 11,
+      "seed_deg": [
+        -35.0,
+        -55.0,
+        40.0
+      ],
+      "message": "converged"
+    },
+    {
+      "label": "high pose",
+      "target": {
+        "x_m": 0.45,
+        "y_m": 0.68,
+        "phi_deg": 35.0
+      },
+      "success": true,
+      "q_deg": [
+        101.718256,
+        -85.809009,
+        19.091462
+      ],
+      "achieved_pose": {
+        "x_m": 0.449986,
+        "y_m": 0.679958,
+        "phi_deg": 35.000709
+      },
+      "position_error_m": 4.455e-05,
+      "angle_error_deg": 0.000709,
+      "iterations": 6,
+      "seed_deg": [
+        35.0,
+        -55.0,
+        40.0
+      ],
+      "message": "converged"
+    },
+    {
+      "label": "left pose",
+      "target": {
+        "x_m": -0.55,
+        "y_m": 0.42,
+        "phi_deg": 120.0
+      },
+      "success": true,
+      "q_deg": [
+        -160.993363,
+        -109.10276,
+        30.097311
+      ],
+      "achieved_pose": {
+        "x_m": -0.549884,
+        "y_m": 0.419948,
+        "phi_deg": 120.001188
+      },
+      "position_error_m": 0.00012727,
+      "angle_error_deg": 0.001188,
+      "iterations": 22,
+      "seed_deg": [
+        -35.0,
+        -55.0,
+        40.0
+      ],
+      "message": "converged"
+    },
+    {
+      "label": "too far",
+      "target": {
+        "x_m": 1.25,
+        "y_m": 0.4,
+        "phi_deg": 0.0
+      },
+      "success": false,
+      "q_deg": [
+        22.372177,
+        -1.96416,
+        -19.301332
+      ],
+      "achieved_pose": {
+        "x_m": 0.994114,
+        "y_m": 0.298154,
+        "phi_deg": 1.106685
+      },
+      "position_error_m": 0.27540922,
+      "angle_error_deg": 1.106684,
+      "iterations": 120,
+      "seed_deg": [
+        15.0,
+        110.0,
+        -110.0
+      ],
+      "message": "no seed converged; target may be unreachable"
+    }
+  ],
+  "trajectory": {
+    "duration_s": 4.0,
+    "samples": 81,
+    "end_q_deg": [
+      72.274843,
+      -66.231763,
+      -26.042614
+    ],
+    "obstacle": {
+      "name": "fixture",
+      "x_m": 0.58,
+      "y_m": -0.05,
+      "radius_m": 0.09
+    },
+    "collision_samples": 0
+  },
+  "pid": {
+    "final_q_deg": [
+      72.643,
+      -68.102,
+      -27.712
+    ],
+    "final_error_deg": [
+      0.368,
+      1.87,
+      1.669
+    ],
+    "settling_time_s": 3.69,
+    "overshoot_deg": [
+      5.333,
+      7.301,
+      8.089
+    ],
+    "max_abs_torque_nm": [
+      18.255,
+      10.093,
+      12.882
+    ]
+  },
+  "note": "Simulation only; no hardware validation was performed."
+}
